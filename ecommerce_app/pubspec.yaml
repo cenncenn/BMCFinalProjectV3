@@ -84,5 +84,3 @@ flutter_native_splash:
   # Web: only supports `true` (boolean), no image/color override
 
   web: true
-
-

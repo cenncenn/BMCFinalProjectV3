@@ -3,7 +3,6 @@ import 'package:flutter/material.dart';
 import 'package:firebase_auth/firebase_auth.dart'; // 1. Add Firebase Auth import
 import 'package:cloud_firestore/cloud_firestore.dart'; // 1. ADD THIS IMPORT
 
-
 // 1. Create a StatefulWidget
 class SignUpScreen extends StatefulWidget {
   const SignUpScreen({super.key});

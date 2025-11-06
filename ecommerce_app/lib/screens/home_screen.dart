@@ -8,7 +8,6 @@ import 'package:ecommerce_app/providers/cart_provider.dart'; // 1. ADD THIS
 import 'package:ecommerce_app/screens/cart_screen.dart'; // 2. ADD THIS
 import 'package:provider/provider.dart'; // 3. ADD THIS
 
-
 // 3. Change StatelessWidget to StatefulWidget
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -202,4 +201,3 @@ class _HomeScreenState extends State<HomeScreen> {
     );
   }
 }
-
